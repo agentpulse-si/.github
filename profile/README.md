@@ -26,6 +26,11 @@ It has Python and TypeScript SDKs, built on OpenTelemetry.
 
 ### Where things stand
 
-AgentPulse is being prepared for its first testers. The code isn't public yet, and online accounts aren't open. If you run an AI agent and want to try it early, [join the waitlist](https://pulseof.si) or write to vishwajitsinh@pulseof.si.
+Online accounts are open. Every feature is free for your first 45 days, then you move to the free plan. No card needed. [Create an account](https://pulseof.si/signup/) or [follow the tutorial](https://pulseof.si/tutorial/).
+
+Accounts aren't open yet in Quebec, the European Union, Iceland, Liechtenstein, Norway and the United Kingdom. The code isn't public yet.
+
+- Python: `pip install agentpulse-si`
+- TypeScript: `npm install agentpulse-si`
 
 <sub>Made in Toronto by Vishwajitsinh K Mahida.</sub>
